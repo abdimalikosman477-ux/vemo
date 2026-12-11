@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- =====================================================================
+     VEMO SITE SETTINGS: the only lines you need to edit.
+
+     SELAR_LINK: paste your Selar product link between the quotes,
+                 for example "https://selar.com/abc123".
+                 Every Buy button on the page uses this one link.
+     ===================================================================== -->
+<script>
+  window.VEMO = {
+    SELAR_LINK: "",
+    PRICE: "$15",
+    TIKTOK_URL: "https://www.tiktok.com/@vemostudio6",
+    INSTAGRAM_URL: "https://www.instagram.com/vemostudio6/",
+    AMAZON_CONCEPT_VIDEO: "",   // when ready: "assets/work/amazon-ui-concept.mp4"
+    AMAZON_CONCEPT_POSTER: ""   // optional:   "assets/work/amazon-ui-concept.jpg"
+  };
+</script>
+<!-- ===================================================================== -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VEMO Road Map · Build your own AI motion studio with Claude</title>
+<meta name="description" content="Type one sentence. Get a motion video. The VEMO Road Map shows you, step by step, how to build your own AI motion studio with Claude. $15, instant download.">
+<meta name="theme-color" content="#080A52">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VEMO · AI Motion Studio">
+<meta property="og:title" content="Type one sentence. Get a motion video.">
+<meta property="og:description" content="Build your own AI motion studio with Claude, step by step. The VEMO Road Map: $15, instant download.">
+<meta property="og:url" content="https://abdimalikosman477-ux.github.io/vemo/">
+<meta property="og:image" content="https://abdimalikosman477-ux.github.io/vemo/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+
+<script>
+  // Hide animated elements until the motion script is ready. If it never loads, show everything.
+  document.documentElement.classList.add("js");
+  setTimeout(function () { if (!window.__vemoReady) document.documentElement.classList.add("reveal-all", "fallback"); }, 3000);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="v-mark" viewBox="0 0 1024 1024">
+      <line x1="651" y1="281" x2="507" y2="700" stroke="#EB2188" stroke-opacity="0.18" stroke-width="128" stroke-linecap="round"/>
+      <line x1="711" y1="281" x2="548" y2="700" stroke="#EB2188" stroke-opacity="0.38" stroke-width="128" stroke-linecap="round"/>
+      <line x1="303" y1="263" x2="498" y2="767" stroke="#080A52" stroke-width="128" stroke-linecap="round"/>
+      <line x1="760" y1="265" x2="541" y2="767" stroke="#EB2188" stroke-width="128" stroke-linecap="round"/>
+      <circle cx="853" cy="366" r="34" fill="#EB2188"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v13M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- ============================== NAV ============================== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="VEMO, back to top">
+      <span class="brand-mark"><svg><use href="#v-mark"/></svg></span>
+      <span class="brand-word">VEMO</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#get">What you get</a>
+      <a href="#work">Our work</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sm" data-buy href="#buy">Get it · <span data-price>$15</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================== 1. HERO ============================== -->
+<section class="hero" id="top" data-run>
+  <div class="hero-bg" aria-hidden="true">
+    <span class="glow g1"></span>
+    <span class="glow g2"></span>
+    <span class="glow g3"></span>
+    <div class="dots"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" data-hero="eyebrow">The VEMO Road Map</p>
+      <h1 class="hero-title">
+        <span class="t-line"><span class="hw">Type</span>
+        <span class="hl"><span class="hw">one</span> <span class="hw">sentence.</span><svg class="swoosh" viewBox="0 0 300 26" aria-hidden="true"><path d="M4 18 C 70 6, 190 2, 296 12" pathLength="1"/></svg></span></span>
+        <span class="t-line"><span class="hw">Get</span> <span class="hw">a</span> <span class="hw">motion</span> <span class="hw">video.</span></span>
+      </h1>
+      <p class="hero-sub" data-hero="sub">Build your own AI motion studio with Claude, step by step.</p>
+      <div class="hero-cta" data-hero="cta">
+        <a class="btn btn-xl" data-buy data-magnetic href="#buy">
+          <span>Get the Road Map</span>
+          <svg class="ico"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="link-more" href="#demo">See it in action <svg class="ico"><use href="#i-down"/></svg></a>
+      </div>
+      <ul class="hero-facts" data-hero="facts">
+        <li><span data-price>$15</span></li>
+        <li>Instant download</li>
+        <li>No coding needed</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual">
+      <div class="echo-bars" aria-hidden="true"><span class="bar eb3"></span><span class="bar eb2"></span><span class="bar eb1"></span></div>
+      <div class="phone-wrap">
+        <div class="phone" id="phone" role="img" aria-label="Animation: a sentence types itself into a chat, then turns into a motion video">
+          <div class="phone-screen">
+            <div class="island"></div>
+            <div class="app-bar">
+              <span class="app-avatar"><svg><use href="#v-mark"/></svg></span>
+              <div class="app-title"><b>VEMO Studio</b><small>AI motion editor</small></div>
+            </div>
+            <div class="chat" id="chat"></div>
+            <div class="composer">
+              <div class="field"><span class="ph" id="ph">Describe your video…</span><span id="typed"></span><span class="caret"></span></div>
+              <span class="send" id="send"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </div>
+            <div class="player" id="player">
+              <div class="stage" id="stage"></div>
+              <span class="player-tag"><svg><use href="#i-play"/></svg> Preview</span>
+              <div class="player-ui"><span class="pbar"><i id="pfill"></i></span><span class="ptime" id="ptime">0:00</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 2. DEMO ============================== -->
+<section class="section demo" id="demo">
+  <div class="container demo-grid">
+    <div class="demo-stage">
+      <div class="demo-frame">
+        <video id="demoVideo" data-autoplay autoplay muted loop playsinline preload="metadata"
+               poster="assets/img/vemo-promo-poster.jpg" aria-label="VEMO promo video">
+          <source src="assets/video/vemo-promo.mp4" type="video/mp4">
+        </video>
+        <button class="sound" id="soundBtn" type="button" aria-pressed="false">
+          <svg class="s-off" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M17 9l5 6M22 9l-5 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <svg class="s-on" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <span class="sound-label">Tap for sound</span>
+        </button>
+      </div>
+    </div>
+    <div class="demo-copy">
+      <p class="eyebrow" data-reveal>Demo</p>
+      <h2 data-split>Made by the studio <em>you'll build</em></h2>
+      <p class="lead" data-reveal>Our VEMO promo, made with Claude Code in our own AI motion studio: planned, animated, voiced and rendered.</p>
+      <ul class="tags">
+        <li data-reveal>AI voiceover</li>
+        <li data-reveal>Kinetic text</li>
+        <li data-reveal>Logo animation</li>
+        <li data-reveal>9:16 for TikTok &amp; Reels</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 3. HOW IT WORKS ============================== -->
+<section class="section how" id="how">
+  <div class="container">
+    <header class="sec-head">
+      <p class="eyebrow" data-reveal>How it works</p>
+      <h2 data-split>Three steps to your own <em>motion studio</em></h2>
+    </header>
+
+    <div class="steps">
+      <div class="steps-line" aria-hidden="true"><span></span></div>
+
+      <article class="step" data-step>
+        <span class="step-num">01</span>
+        <div class="step-art art-drop" data-run aria-hidden="true">
+          <span class="clip c1"><svg><use href="#i-play"/></svg></span>
+          <span class="clip c2"><svg><use href="#i-play"/></svg></span>
+          <span class="clip c3"><svg><use href="#i-play"/></svg></span>
+          <div class="folder"><span>REFERENCE</span></div>
+        </div>
+        <h3>Drop in videos you love</h3>
+        <p>Put 2 to 5 videos you love into one folder. They're teachers, not templates.</p>
+      </article>
+
+      <article class="step" data-step>
+        <span class="step-num">02</span>
+        <div class="step-art art-learn" data-run aria-hidden="true">
+          <div class="frame"><span class="scan"></span><i></i><i></i><i></i></div>
+          <div class="chips">
+            <span class="chip k1">pacing</span>
+            <span class="chip k2">colours</span>
+            <span class="chip k3">text motion</span>
+            <span class="chip file k4">HOUSE_STYLE.md</span>
+          </div>
+        </div>
+        <h3>AI learns the style</h3>
+        <p>Claude studies the pacing, colours and how the text moves, then writes your own house style.</p>
+      </article>
+
+      <article class="step" data-step>
+        <span class="step-num">03</span>
+        <div class="step-art art-type" data-run aria-hidden="true">
+          <div class="mini-input"><span class="mini-text">make a video about my bakery</span><span class="mini-caret"></span></div>
+          <div class="mini-play"><span class="ring"></span><svg><use href="#i-play"/></svg></div>
+        </div>
+        <h3>Type one sentence, get a video</h3>
+        <p>Claude plans it, shows you a preview, and exports it when you say yes.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 4. WHAT YOU GET ============================== -->
+<section class="section get" id="get">
+  <div class="container">
+    <header class="sec-head">
+      <p class="eyebrow" data-reveal>What you get</p>
+      <h2 data-split>Everything you need to <em>build it</em></h2>
+    </header>
+
+    <ul class="stats" aria-label="The Road Map in numbers">
+      <li data-reveal><b data-count="16">16</b><span>pages</span></li>
+      <li data-reveal><b data-count="7">7</b><span>stops on the road</span></li>
+      <li data-reveal><b data-count="12">12</b><span>AI skills</span></li>
+      <li data-reveal><b data-count="1">1</b><span>Master Prompt</span></li>
+    </ul>
+
+    <div class="get-grid">
+      <div class="rm-stack" aria-hidden="true">
+        <div class="rm-page rm-p3"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="rm-page rm-p2"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="rm-page rm-cover">
+          <div class="rm-top"><span class="rm-logo"><svg><use href="#v-mark"/></svg></span><span>VEMO</span></div>
+          <p class="rm-kicker">The Road Map · Edition 1</p>
+          <p class="rm-title">AI EDITOR</p>
+          <p class="rm-sub">Build your own AI motion studio with Claude, step by step.</p>
+          <svg class="rm-road" viewBox="0 0 200 62">
+            <polyline class="rm-path" points="9,52 38,36 67,44 97,26 127,34 157,14 189,20" pathLength="1"/>
+            <g class="rm-dots"><circle cx="9" cy="52" r="5"/><circle cx="38" cy="36" r="5"/><circle cx="67" cy="44" r="5"/><circle cx="97" cy="26" r="5"/><circle cx="127" cy="34" r="5"/><circle cx="157" cy="14" r="5"/><circle cx="189" cy="20" r="5"/></g>
+          </svg>
+          <p class="rm-foot">16 pages · PDF</p>
+        </div>
+      </div>
+
+      <ul class="get-list">
+        <li class="get-item">
+          <svg class="ck" viewBox="0 0 40 40" aria-hidden="true"><circle class="ck-circle" cx="20" cy="20" r="17" pathLength="1"/><path class="ck-path" d="M12.5 20.5l5 5 10-11" pathLength="1"/></svg>
+          <div><h3>The 16-page Road Map</h3><p>7 stops from zero to your own AI motion studio, in plain words.</p></div>
+        </li>
+        <li class="get-item">
+          <svg class="ck" viewBox="0 0 40 40" aria-hidden="true"><circle class="ck-circle" cx="20" cy="20" r="17" pathLength="1"/><path class="ck-path" d="M12.5 20.5l5 5 10-11" pathLength="1"/></svg>
+          <div><h3>The Master Prompt</h3><p>Paste it once into Claude Code and it sets up your whole studio.</p></div>
+        </li>
+        <li class="get-item">
+          <svg class="ck" viewBox="0 0 40 40" aria-hidden="true"><circle class="ck-circle" cx="20" cy="20" r="17" pathLength="1"/><path class="ck-path" d="M12.5 20.5l5 5 10-11" pathLength="1"/></svg>
+          <div><h3>12 AI skills</h3><p>Motion videos, motion websites, style learning, a hook scorer, trend radar and more. Claude builds them for you.</p></div>
+        </li>
+        <li class="get-item">
+          <svg class="ck" viewBox="0 0 40 40" aria-hidden="true"><circle class="ck-circle" cx="20" cy="20" r="17" pathLength="1"/><path class="ck-path" d="M12.5 20.5l5 5 10-11" pathLength="1"/></svg>
+          <div><h3>Business analyst setup</h3><p>Reads your TikTok, Instagram and YouTube stats and tells you what to post next. Read-only.</p></div>
+        </li>
+        <li class="get-item">
+          <svg class="ck" viewBox="0 0 40 40" aria-hidden="true"><circle class="ck-circle" cx="20" cy="20" r="17" pathLength="1"/><path class="ck-path" d="M12.5 20.5l5 5 10-11" pathLength="1"/></svg>
+          <div><h3>Commands cheat sheet</h3><p>What to type every day, on one page.</p></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="marquee" data-run aria-label="The 12 skills">
+    <div class="track">
+      <span>analyze-reference</span><span class="pk">motion-style</span><span>motion-video</span><span class="pk">motion-website</span><span>export</span><span class="pk">hook-scorer</span><span>best-time-to-post</span><span class="pk">trend-radar</span><span>comment-miner</span><span class="pk">templates-pack</span><span>thumbnail-maker</span><span class="pk">brand-kit</span>
+      <span aria-hidden="true">analyze-reference</span><span class="pk" aria-hidden="true">motion-style</span><span aria-hidden="true">motion-video</span><span class="pk" aria-hidden="true">motion-website</span><span aria-hidden="true">export</span><span class="pk" aria-hidden="true">hook-scorer</span><span aria-hidden="true">best-time-to-post</span><span class="pk" aria-hidden="true">trend-radar</span><span aria-hidden="true">comment-miner</span><span class="pk" aria-hidden="true">templates-pack</span><span aria-hidden="true">thumbnail-maker</span><span class="pk" aria-hidden="true">brand-kit</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 5. OUR WORK ============================== -->
+<section class="section work" id="work">
+  <div class="container">
+    <header class="sec-head">
+      <p class="eyebrow" data-reveal>Our work</p>
+      <h2 data-split>Made in the VEMO <em>studio</em></h2>
+    </header>
+
+    <div class="work-grid">
+      <article class="work-card" data-tilt data-reveal>
+        <div class="work-media">
+          <video data-autoplay muted loop playsinline preload="none" poster="assets/img/vemo-promo-poster.jpg" aria-label="VEMO promo video">
+            <source src="assets/video/vemo-promo.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="work-info">
+          <h3>VEMO promo</h3>
+          <p>9:16 · AI voiceover · motion graphics</p>
+        </div>
+      </article>
+
+      <article class="work-card" id="conceptCard" data-tilt data-reveal>
+        <span class="badge">Unofficial concept</span>
+        <div class="work-media concept" data-run>
+          <div class="skel" aria-hidden="true">
+            <div class="sk-search"><i></i></div>
+            <div class="sk-row"><span class="sk-chip"></span><span class="sk-chip"></span><span class="sk-chip"></span></div>
+            <div class="sk-grid"><span class="sk-tile"></span><span class="sk-tile"></span><span class="sk-tile"></span><span class="sk-tile"></span></div>
+            <div class="sk-cart"><b>1</b></div>
+          </div>
+          <span class="soon">Video coming soon</span>
+        </div>
+        <div class="work-info">
+          <h3>Amazon UI concept</h3>
+          <p>Shopping app motion study · not affiliated with Amazon</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 6. FAQ ============================== -->
+<section class="section faq" id="faq">
+  <div class="container faq-wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-reveal>FAQ</p>
+      <h2 data-split>Questions, <em>answered</em></h2>
+    </header>
+
+    <div class="faq-list">
+      <div class="faq-item" data-reveal>
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa1" id="fq1">Do I need to code?<span class="pm" aria-hidden="true"></span></button></h3>
+        <div class="faq-a" id="fa1" role="region" aria-labelledby="fq1"><p>No. You talk to Claude in plain words. The Master Prompt tells Claude what to build and install, and you click “approve” when it asks. The Road Map explains every step simply.</p></div>
+      </div>
+      <div class="faq-item" data-reveal>
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa2" id="fq2">What do I need?<span class="pm" aria-hidden="true"></span></button></h3>
+        <div class="faq-a" id="fa2" role="region" aria-labelledby="fq2"><p>A computer, a paid Claude plan (Pro or higher) with Claude Code, and a few free tools: Node.js, ffmpeg and Python. Claude checks for them and installs what's missing. Composio is optional, for the business analyst.</p></div>
+      </div>
+      <div class="faq-item" data-reveal>
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa3" id="fq3">How long does setup take?<span class="pm" aria-hidden="true"></span></button></h3>
+        <div class="faq-a" id="fa3" role="region" aria-labelledby="fq3"><p>The core setup fits in an afternoon: about an hour for the tools, 10 minutes for the folder, then 1 to 2 hours while Claude builds your skills. The whole road, including the learning loop and the analyst, takes about 1 to 2 weeks at an hour a day.</p></div>
+      </div>
+      <div class="faq-item" data-reveal>
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa4" id="fq4">Will my videos look copied?<span class="pm" aria-hidden="true"></span></button></h3>
+        <div class="faq-a" id="fa4" role="region" aria-labelledby="fq4"><p>No. Claude learns the principles from your references (pacing, colours, how text moves) and mixes them into your own house style. It's told never to reuse footage, music, logos, text or exact layouts, and to change anything that looks too close to a reference.</p></div>
+      </div>
+      <div class="faq-item" data-reveal>
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa5" id="fq5">How do I get it after paying?<span class="pm" aria-hidden="true"></span></button></h3>
+        <div class="faq-a" id="fa5" role="region" aria-labelledby="fq5"><p>Checkout is handled securely by Selar. As soon as your payment goes through, you can download the Road Map PDF and the Master Prompt instantly.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 7. FINAL CTA ============================== -->
+<section class="section buy" id="buy">
+  <div class="container">
+    <div class="buy-card">
+      <div class="buy-outline" aria-hidden="true">ROAD MAP · ROAD MAP · ROAD MAP</div>
+      <span class="buy-glow" aria-hidden="true"></span>
+      <p class="eyebrow" data-reveal>Get the Road Map</p>
+      <h2 data-split>Build your AI motion studio <em>today</em></h2>
+      <p class="price"><span class="price-num" data-price>$15</span></p>
+      <p class="price-note" data-reveal><svg class="ico"><use href="#i-download"/></svg> Instant download</p>
+      <div data-reveal>
+        <a class="btn btn-xl" data-buy data-magnetic href="#buy"><span>Buy the Road Map</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+      <p class="fine" data-reveal>Secure checkout with Selar · PDF + Master Prompt</p>
+      <ul class="buy-list" data-reveal>
+        <li>16-page Road Map</li><li>Master Prompt</li><li>12 AI skills</li><li>Analyst setup</li><li>Cheat sheet</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="footer">
+  <div class="container foot-grid">
+    <a class="brand" href="#top" aria-label="VEMO, back to top">
+      <span class="brand-mark"><svg><use href="#v-mark"/></svg></span>
+      <span class="brand-word">VEMO</span>
+      <span class="brand-tag">AI Motion Studio</span>
+    </a>
+    <div class="foot-social">
+      <a class="handle" data-tiktok href="https://www.tiktok.com/@vemostudio6" rel="noopener">@vemostudio6</a>
+      <span class="foot-links"><a data-tiktok href="https://www.tiktok.com/@vemostudio6" rel="noopener">TikTok</a> · <a data-instagram href="https://www.instagram.com/vemostudio6/" rel="noopener">Instagram</a></span>
+    </div>
+  </div>
+  <div class="container foot-fine">
+    <p>© <span id="year">2026</span> VEMO · AI Motion Studio</p>
+    <p>Claude and Claude Code are products of Anthropic. VEMO is independent and not affiliated with Anthropic. Amazon is a trademark of Amazon.com, Inc.; the Amazon UI concept is an unofficial design study, not affiliated with or endorsed by Amazon.</p>
+  </div>
+</footer>
+
+<!-- Sticky buy bar (phones) + toast -->
+<div class="buybar" id="buybar">
+  <div class="buybar-txt"><b>VEMO Road Map</b><span>Instant download</span></div>
+  <a class="btn btn-sm" data-buy href="#buy">Get it · <span data-price>$15</span></a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
