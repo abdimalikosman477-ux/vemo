@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  var CFG = Object.assign({ SELAR_LINK: "", PRICE: "$15" }, window.VEMO || {});
+  var CFG = Object.assign({ STORE_LINK: "", PRICE: "$4.99" }, window.VEMO || {});
   var root = document.documentElement;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
@@ -15,7 +15,7 @@
   /* ------------------------------------------------------------------
      Settings → page
      ------------------------------------------------------------------ */
-  var link = String(CFG.SELAR_LINK || "").trim();
+  var link = String(CFG.STORE_LINK || "").trim();
   var hasLink = /^https?:\/\//i.test(link);
   $$("[data-buy]").forEach(function (a) {
     if (hasLink) {
